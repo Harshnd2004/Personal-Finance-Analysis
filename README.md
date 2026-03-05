@@ -104,4 +104,4 @@ This allows deeper financial analysis and comparison across years.
 
 ## Dashboard Preview
 
-![Finance Dashboard](Finance_Dashboard.png)
+![Finance Dashboard](https://github.com/Harshnd2004/Personal-Finance-Analysis/blob/main/Snapshot%20of%20Finance%20Dashboard.PNG)
